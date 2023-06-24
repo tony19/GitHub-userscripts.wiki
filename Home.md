@@ -2,4 +2,4 @@
 
 ## GitHub Projects
 
- * [GitHub project repo links]() - Displays links for all repos found in project board.
+ * [GitHub project repo links](https://github.com/tony19/GitHub-userscripts/wiki/GitHub-project-repo-links) - Displays links for all repos found in project board.
