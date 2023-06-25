@@ -1,7 +1,7 @@
-A userscript that adds links to all repos found in a project board.
+A userscript that does the following:
 
- * The repo links are added to the top nav bar.
- * Card headers in the project board have their repo names linkified.
+ * Replaces the repo name in project card headers (static text) with link to the repo
+ * Adds the repo links to the top navbar
 
 View [source](https://github.com/tony19/GitHub-userscripts/blob/main/github-project-repo-links.user.js)
 
