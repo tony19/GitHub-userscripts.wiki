@@ -1,6 +1,6 @@
 A userscript that does the following:
 
- * Replaces the repo name in project card headers (static text) with link to the repo
+ * Replaces the repo name in project card headers (static text) with a link to the repo
  * Adds the repo links to the top navbar
 
 View [source](https://github.com/tony19/GitHub-userscripts/blob/main/github-project-repo-links.user.js)
